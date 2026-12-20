@@ -1,0 +1,25 @@
+{
+  "name": "tizentube-mejorado",
+  "appName": "TizenTube Mejorado",
+  "version": "1.15.2-m1",
+  "description": "TizenTube 1.15.2 con limpieza extra de anuncios. Basado en TizenTube de Reis Can (GPL-3.0).",
+  "packageType": "mods",
+  "websiteURL": "https://youtube.com/tv?additionalDataUrl=http%3A%2F%2Flocalhost%3A8085%2Fdial%2Fapps%2FYouTube",
+  "main": "dist/userScript.js",
+  "author": "Reis Can",
+  "serviceFile": "dist/service.js",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackNext",
+    "MediaTrackPrevious"
+  ],
+  "repository": {
+    "url": "https://github.com/xexu059/tizentube-mejorado"
+  },
+  "license": "GPL-3.0-only"
+}
